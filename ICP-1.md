@@ -1,0 +1,2 @@
+Welcome to the koushik wiki!
+in this ICP1 i have learnt how to install git in local desktop and websphere. Also learned how to create repositories in GIT and how to push changes done in local GIT to remote GIT
